@@ -4,17 +4,6 @@ public record SnesGame(
         Long id,
         String title,
         int releaseYear,
-        String genre,
-        int stock
+        String genre
 ) {
-    public boolean isAvailable() {
-        return stock > 0;
-    }
-
-    public SnesGame reserveOne() {
-        if (!isAvailable()) {
-            throw new OutOfStockException(id);
-        }
-        return new SnesGame(id, title, releaseYear, genre, stock - 1);
-    }
 }

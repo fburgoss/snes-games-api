@@ -6,5 +6,4 @@ import java.util.Optional;
 public interface SnesGameRepository {
     List<SnesGame> findAll();
     Optional<SnesGame> findById(Long id);
-    SnesGame save(SnesGame game);
 }
